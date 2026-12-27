@@ -1,11 +1,21 @@
-<div align="center">
+# ClinicalCase AI - Synthetic Patient Generator
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+This project generates detailed synthetic patient cases for medical education and training using Gemini AI.
 
-  <h1>Built with AI Studio</h2>
+## Deployment on Vercel
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+To ensure Vercel picks up the latest changes:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1.  **Export to GitHub** from AI Studio (Settings -> Export to GitHub).
+2.  Go to your **Vercel Dashboard**.
+3.  Select the **ClinicalCase AI** project.
+4.  Go to the **Deployments** tab.
+5.  If the latest commit from GitHub is not appearing, go to **Settings -> Git** and ensure the **Production Branch** is set to `main`.
+6.  You can also manually trigger a deployment by clicking the **"..." (three dots)** next to a previous deployment and selecting **"Redeploy"**.
 
-</div>
+## Environment Variables
+
+Make sure to set the following environment variables in Vercel:
+
+- `GEMINI_API_KEY`: Your Google Gemini API key.
+- `VITE_GEMINI_API_KEY`: (Optional) For client-side access.
